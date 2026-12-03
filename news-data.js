@@ -1,11 +1,67 @@
 
 window.GOA_NEWS_ARTICLES = [
   {
+    id: "wodryn-relics",
+    title: "WODRYN — GOT HIS RELICS",
+    label: "NEW RELICS",
+    category: "heroes",
+    order: 4,
+    image: "Images/News/wodryn-relics-cover.jpg",
+    url: "wodryn-relics.html",
+    subtitle: "WILDWOOD FURY • BARK RENEWAL • RELIC LEVEL 10",
+    description:
+      "Wodryn has his Relics. Wildwood Fury adds physical damage to Critical Hits and Bark Renewal strikes after six hits taken with Oak Bark active. Tested at Level 10 in nine battles with three teams.",
+    button: "READ NEWS →"
+  },
+
+  {
+    id: "valdur-new-titan",
+    title: "VALDUR — NEW TITAN",
+    label: "NEW TITAN",
+    category: "titans",
+    order: 5,
+    image: "Images/News/valdur-new-titan-cover.jpg",
+    url: "valdur-new-titan.html",
+    subtitle: "ELARITE SUMMONER • CHILD OF ELARITE • RESONANCE",
+    description:
+      "Valdur completes the Elarite team. Full upgrade to Absolute Star, three Artifacts, Child of Elarite and Elarite Resonance, tested on defense in six matchups including the Elarite mirror.",
+    button: "READ NEWS →"
+  },
+
+  {
+    id: "realm-level-30-update",
+    title: "REALM — LEVEL 30 UPDATE",
+    label: "REALM UPDATE",
+    category: "realm",
+    order: 6,
+    image: "Images/News/realm-level-30-update-cover.jpg",
+    url: "realm-level-30-update.html",
+    subtitle: "TIER 10 TROOPS • FACTION SENTINELS • RESOURCE PROTECTION",
+    description:
+      "The Realm cap moves from Level 25 to 30. More Resource Protection, a bigger Infirmary, Tier 10 troops with their Honor Marks costs, and six Faction Sentinels explained.",
+    button: "READ NEWS →"
+  },
+
+  {
+    id: "valdur-health-skin-tested",
+    title: "VALDUR — HEALTH SKIN TESTED",
+    label: "BATTLE TEST",
+    category: "titans",
+    order: 8,
+    image: "Images/News/valdur-health-skin-tested-cover.jpg",
+    url: "valdur-health-skin-tested.html",
+    subtitle: "PRIMORDIAL SKIN PLUS • ELARITE • ATTACK & DEFENSE",
+    description:
+      "Valdur's maxed Health Skin lifts his Health from 9,690,553 to 14,936,503. The full Elarite team won all three attacking series, but Earth, Dark and the mirror still beat its defense.",
+    button: "READ NEWS →"
+  },
+
+  {
     id: "judge-relics",
     title: "JUDGE — GOT HIS RELICS",
     label: "NEW RELICS",
     category: "heroes",
-    order: 5,
+    order: 7,
     image: "Images/News/judge-relics-cover.jpg",
     url: "judge-relics.html",
     subtitle: "OVERLOAD • ION CYCLONE • RELIC LEVEL 10",
@@ -18,7 +74,7 @@ window.GOA_NEWS_ARTICLES = [
     title: "EVA — NEW TALISMAN",
     label: "NEW TALISMAN",
     category: "heroes",
-    order: 4,
+    order: 9,
     image: "Images/News/eva-new-talisman-cover.jpg",
     url: "eva-new-talisman.html",
     subtitle: "TALISMAN OF SNIPER • HEALTH • ARMOR",
