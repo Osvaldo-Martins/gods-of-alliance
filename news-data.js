@@ -6,7 +6,7 @@ window.GOA_NEWS_ARTICLES = [
     label: "NEW TALISMAN",
     category: "heroes",
     order: 4,
-    image: "Images/News/eva-new-talisman.jpg",
+    image: "Images/News/eva-new-talisman-cover.jpg",
     url: "eva-new-talisman.html",
     subtitle: "TALISMAN OF SNIPER • HEALTH • ARMOR",
     description:
