@@ -1,0 +1,849 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Judge Relics — Overload &amp; Ion Cyclone at Level 10 | Gods of Alliance</title>
+
+  <meta
+    name="description"
+    content="Judge has his Legendary Relics. Overload extends stuns already in progress and Ion Cyclone strikes six times per enemy at Level 10. Tested in three attacks with Polaris, Julius, Byrna and Folio."
+  >
+
+  <meta name="robots" content="index, follow">
+
+  <link
+    rel="canonical"
+    href="https://www.godsofalliancehwa.com/judge-relics.html"
+  >
+
+  <!-- OPEN GRAPH -->
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Gods of Alliance">
+
+  <meta
+    property="og:title"
+    content="Judge Got His Relics — Level 10 Tested"
+  >
+
+  <meta
+    property="og:description"
+    content="Overload, a six-strike Ion Cyclone and the Judge + Polaris stun setup, tested in three attacks at Relic Level 10."
+  >
+
+  <meta
+    property="og:url"
+    content="https://www.godsofalliancehwa.com/judge-relics.html"
+  >
+
+  <meta
+    property="og:image"
+    content="https://www.godsofalliancehwa.com/Images/News/judge-relics-cover.jpg"
+  >
+
+  <meta
+    property="og:image:alt"
+    content="Judge Relics Explained"
+  >
+
+  <!-- TWITTER / X -->
+
+  <meta name="twitter:card" content="summary_large_image">
+
+  <meta
+    name="twitter:title"
+    content="Judge Got His Relics — Level 10 Tested"
+  >
+
+  <meta
+    name="twitter:description"
+    content="What 330 Relic Shards unlock for Judge, and how his stuns work with Polaris. Three attacks at Relic Level 10."
+  >
+
+  <meta
+    name="twitter:image"
+    content="https://www.godsofalliancehwa.com/Images/News/judge-relics-cover.jpg"
+  >
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --bg: #07060a;
+      --panel: #0e0b12;
+      --panel-soft: #15101a;
+      --red: #c81f4c;
+      --red-bright: #ff315f;
+      --magenta: #f12d9d;
+      --purple: #9b4dff;
+      --gold: #e7bd64;
+      --gold-light: #ffe5a0;
+      --white: #ffffff;
+      --text: #ece6ee;
+      --muted: #aaa0ad;
+      --border: rgba(231, 189, 100, 0.20);
+    }
+
+    body {
+      min-height: 100vh;
+      background:
+        radial-gradient(circle at 12% 8%, rgba(241, 45, 157, 0.12), transparent 30%),
+        radial-gradient(circle at 90% 18%, rgba(200, 31, 76, 0.10), transparent 28%),
+        linear-gradient(180deg, #0c0710 0%, var(--bg) 48%, #050506 100%);
+      color: var(--text);
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.7;
+    }
+
+    .page {
+      width: min(1180px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 55px 0 85px;
+    }
+
+    /* HERO */
+
+    .hero {
+      text-align: center;
+    }
+
+    .eyebrow {
+      color: var(--gold);
+      font-size: 11px;
+      font-weight: 900;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      max-width: 980px;
+      margin: 0 auto;
+      color: var(--gold-light);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(42px, 7vw, 76px);
+      line-height: 1;
+    }
+
+    .subtitle {
+      max-width: 850px;
+      margin: 20px auto 30px;
+      color: var(--muted);
+      font-size: 16px;
+    }
+
+    .cover {
+      width: 100%;
+      display: block;
+      border-radius: 18px;
+      border: 1px solid var(--border);
+      box-shadow:
+        0 25px 70px rgba(0, 0, 0, 0.58),
+        0 0 60px rgba(241, 45, 157, 0.08);
+    }
+
+    .intro {
+      max-width: 900px;
+      margin: 32px auto 0;
+      color: #d8d0da;
+      font-size: 16px;
+    }
+
+    /* GENERAL */
+
+    section {
+      margin-top: 58px;
+    }
+
+    h2 {
+      color: var(--gold-light);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(28px, 4vw, 40px);
+      line-height: 1.15;
+      margin-bottom: 20px;
+    }
+
+    h3 {
+      color: #fff1c6;
+      font-size: 18px;
+      margin-bottom: 8px;
+    }
+
+    .section-copy {
+      max-width: 900px;
+      color: var(--muted);
+      margin-bottom: 24px;
+    }
+
+    /* QUICK INFO */
+
+    .quick-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+    }
+
+    .quick-card {
+      padding: 20px 16px;
+      text-align: center;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+    }
+
+    .quick-card strong {
+      display: block;
+      color: var(--gold-light);
+      font-size: 17px;
+      margin-bottom: 5px;
+    }
+
+    .quick-card span {
+      color: var(--muted);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    /* FEATURE */
+
+    .feature {
+      padding: 30px;
+      background:
+        radial-gradient(circle at 90% 10%, rgba(241, 45, 157, 0.09), transparent 30%),
+        linear-gradient(145deg, #1a0f19, #0c0910);
+      border: 1px solid rgba(231, 189, 100, 0.27);
+      border-radius: 18px;
+    }
+
+    .feature + .feature {
+      margin-top: 16px;
+    }
+
+    .feature p {
+      color: var(--muted);
+    }
+
+    /* CARDS */
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+
+    .card {
+      position: relative;
+      overflow: hidden;
+      padding: 25px;
+      background:
+        linear-gradient(
+          145deg,
+          rgba(34, 16, 29, 0.92),
+          rgba(12, 9, 14, 0.97)
+        );
+      border: 1px solid var(--border);
+      border-radius: 15px;
+    }
+
+    .card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 0;
+      width: 3px;
+      background: linear-gradient(
+        var(--red-bright),
+        var(--magenta),
+        var(--purple)
+      );
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .value {
+      display: block;
+      margin-top: 12px;
+      color: var(--gold-light);
+      font-size: 17px;
+      font-weight: 900;
+    }
+
+    /* COMPARISON */
+
+    .comparison {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+
+    .talisman {
+      padding: 28px;
+      border-radius: 16px;
+      background: var(--panel-soft);
+      border: 1px solid var(--border);
+    }
+
+    .talisman.new {
+      background:
+        radial-gradient(circle at 90% 10%, rgba(241, 45, 157, 0.12), transparent 35%),
+        linear-gradient(145deg, #20101c, #0d0910);
+      border-color: rgba(241, 45, 157, 0.30);
+    }
+
+    .tag {
+      display: inline-block;
+      margin-bottom: 12px;
+      padding: 5px 9px;
+      color: var(--gold-light);
+      background: rgba(231, 189, 100, 0.07);
+      border: 1px solid rgba(231, 189, 100, 0.20);
+      font-size: 10px;
+      font-weight: 900;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+    }
+
+    .talisman p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .stats {
+      margin-top: 18px;
+      padding: 10px 18px;
+      background: rgba(0, 0, 0, 0.24);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      border-radius: 12px;
+    }
+
+    .stat-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      padding: 11px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+      color: var(--muted);
+    }
+
+    .stat-row:last-child {
+      border-bottom: 0;
+    }
+
+    .stat-row strong {
+      color: var(--gold-light);
+      text-align: right;
+    }
+
+    /* NOTE */
+
+    .note {
+      margin-top: 20px;
+      padding: 20px 22px;
+      background: rgba(231, 189, 100, 0.06);
+      border-left: 3px solid var(--gold);
+      border-radius: 0 12px 12px 0;
+      color: #d8d1dc;
+    }
+
+    /* VIDEO */
+
+    .video-wrap {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      overflow: hidden;
+      margin-top: 25px;
+      background: #000;
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+    }
+
+    .video-wrap iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    footer {
+      margin-top: 65px;
+      padding-top: 25px;
+      border-top: 1px solid rgba(255, 255, 255, 0.07);
+      text-align: center;
+      color: #77707c;
+      font-size: 12px;
+    }
+
+    @media (max-width: 850px) {
+      .quick-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .grid-2,
+      .comparison {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 500px) {
+      .page {
+        width: calc(100% - 20px);
+        padding-top: 38px;
+      }
+
+      .quick-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .feature,
+      .card,
+      .talisman {
+        padding: 20px;
+      }
+
+      .stat-row {
+        display: block;
+      }
+
+      .stat-row strong {
+        display: block;
+        text-align: left;
+        margin-top: 4px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <main class="page">
+
+    <!-- HERO -->
+
+    <header class="hero">
+
+      <div class="eyebrow">
+        HERO WARS ALLIANCE • NEWS & BATTLE TESTING
+      </div>
+
+      <h1>Judge — Got His Relics</h1>
+
+      <p class="subtitle">
+        Overload extends a stun already in progress, and Ion Cyclone strikes
+        six times per enemy. Relic Level 10 tested in three attacks.
+      </p>
+
+      <img
+        class="cover"
+        src="Images/News/judge-relics-cover.jpg"
+        alt="Judge Relics Explained — Abilities, Upgrades, Strategy"
+      >
+
+      <p class="intro">
+        Judge has his Legendary Relics. One can extend a stun that is already
+        in progress. The other adds two lightning strikes to his ultimate. We
+        took him to Level 10, then ran the same attack team against three
+        defenses. Watch what happens when Polaris and Judge start casting in
+        the same window.
+      </p>
+
+    </header>
+
+
+    <!-- QUICK INFO -->
+
+    <section>
+
+      <h2>What's New?</h2>
+
+      <div class="quick-grid">
+
+        <div class="quick-card">
+          <strong>Overload</strong>
+          <span>New Skill · Level 1</span>
+        </div>
+
+        <div class="quick-card">
+          <strong>6 Hits per Enemy</strong>
+          <span>Ion Cyclone · Level 10</span>
+        </div>
+
+        <div class="quick-card">
+          <strong>330 Shards</strong>
+          <span>Locked to Level 10</span>
+        </div>
+
+        <div class="quick-card">
+          <strong>3 Attacks</strong>
+          <span>All Five Attackers Survive</span>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- COST -->
+
+    <section>
+
+      <h2>What Level 10 Costs</h2>
+
+      <div class="comparison">
+
+        <article class="talisman">
+
+          <div class="tag">RELIC SHARDS</div>
+
+          <h3>From Locked to Level 10</h3>
+
+          <div class="stats">
+
+            <div class="stat-row">
+              <span>Unlock (Level 1)</span>
+              <strong>50</strong>
+            </div>
+
+            <div class="stat-row">
+              <span>Each upgrade, Levels 2–5</span>
+              <strong>20</strong>
+            </div>
+
+            <div class="stat-row">
+              <span>Each upgrade, Levels 6–10</span>
+              <strong>40</strong>
+            </div>
+
+            <div class="stat-row">
+              <span>Total to Level 10</span>
+              <strong>330</strong>
+            </div>
+
+          </div>
+
+          <p style="margin-top:18px;">
+            Judge also gains Health and Magic Attack along the way, which
+            matters when comparing him with a lower Relic build.
+          </p>
+
+        </article>
+
+
+        <article class="talisman new">
+
+          <div class="tag">JUDGE'S BASE CONTROL</div>
+
+          <h3>Where the Stuns Come From</h3>
+
+          <p style="margin-top:12px;">
+            <b>Ion Cyclone</b> creates a lightning storm that hits every enemy
+            four times at base. <b>Force Field</b> shields the allies on the
+            two outer ends of the formation. <b>Spacial Rift</b> opens in the
+            middle of the enemy team for seven seconds and slows nearby
+            enemies.
+          </p>
+
+          <p style="margin-top:12px;">
+            <b>Enhanced Generator</b> ties them together: Ion Cyclone can stun
+            on hit, Force Field can stun nearby enemies every five seconds,
+            and Spacial Rift can stun when it disappears. The panel lists a
+            one-second stun for each.
+          </p>
+
+        </article>
+
+      </div>
+
+    </section>
+
+
+    <!-- RELICS -->
+
+    <section>
+
+      <h2>The Four Relic Upgrades</h2>
+
+      <p class="section-copy">
+        Levels 1 and 10 are what we tested. Levels 20 and 30 are read from
+        their in-game panels and stay locked in today's fights.
+      </p>
+
+      <div class="grid-2">
+
+        <article class="card">
+
+          <h3>Level 1 — Overload</h3>
+
+          <p>
+            Every eleven seconds, Overload targets the central enemy and the
+            enemies around them and stuns them for two seconds. If one of them
+            is already stunned, Overload extends that stun by two seconds and
+            deals Magic Damage to that enemy.
+          </p>
+
+          <span class="value">
+            New skill · stuns, or extends a stun by 2 s
+          </span>
+
+        </article>
+
+
+        <article class="card">
+
+          <h3>Level 10 — Ion Cyclone</h3>
+
+          <p>
+            Ion Cyclone goes from four hits to six per enemy: two more strikes
+            on every target still in the fight. While the full defense is
+            standing they reach across the formation; later, the same cast
+            keeps striking the last survivor. Each hit is another chance for
+            Enhanced Generator to stun.
+          </p>
+
+          <span class="value">
+            4 → 6 hits per enemy
+          </span>
+
+        </article>
+
+
+        <article class="card">
+
+          <h3>Level 20 — Spacial Rift (preview)</h3>
+
+          <p>
+            Judge reduces the main stat of enemies while they are inside
+            Spacial Rift.
+          </p>
+
+          <span class="value">
+            Enemies in the Rift lose main stat
+          </span>
+
+        </article>
+
+
+        <article class="card">
+
+          <h3>Level 30 — Punishing Shock (preview)</h3>
+
+          <p>
+            When Judge stuns an enemy, he deals additional Magic Damage to
+            them. That extra damage cannot stun.
+          </p>
+
+          <span class="value">
+            Bonus Magic Damage on every stun
+          </span>
+
+        </article>
+
+      </div>
+
+    </section>
+
+
+    <!-- TEAM -->
+
+    <section>
+
+      <h2>The Attack Team</h2>
+
+      <div class="feature">
+
+        <p>
+          <b>Julius, Byrna, Judge, Folio and Polaris</b> attack in every fight.
+          Judge and Julius show the blue Relic badge, and Folio and Byrna show
+          purple, so Folio and Byrna already have their third Legendary
+          effect. Polaris has no Relic badge, but her base kit still gives the
+          team a way to set Judge up.
+        </p>
+
+        <p style="margin-top:14px;">
+          <b>Julius</b> shields the team with Meowsterpiece of Defense, and
+          Purrfect Reflexes speeds up shielded allies — Judge's Force Field
+          can meet that condition too. <b>Byrna</b> adds healing, Energy and
+          a cleanse on Bear Cuddle. <b>Folio</b>'s Inkblot and Ink Copy make
+          him the team's biggest damage dealer.
+        </p>
+
+      </div>
+
+    </section>
+
+
+    <!-- FIGHTS -->
+
+    <section>
+
+      <h2>Three Attacks at Relic Level 10</h2>
+
+      <div class="grid-2">
+
+        <article class="card">
+
+          <h3>Fight 1 — Kendle Defense</h3>
+
+          <p>
+            <b>Defense:</b> Cleaver, Byrna, Dorian, Kendle, Aidan
+          </p>
+
+          <p style="margin-top:12px;">
+            Folio starts an Inkblot, Julius shields, Polaris lands Pulsing
+            Comet behind the defense and Judge follows with Ion Cyclone while
+            several defenders are still standing.
+          </p>
+
+          <span class="value">
+            Won · Judge 2nd in damage, Folio 1st
+          </span>
+
+        </article>
+
+
+        <article class="card">
+
+          <h3>Fight 2 — Luther Defense</h3>
+
+          <p>
+            <b>Defense:</b> Luther, Dante, Iris, Folio, Polaris
+          </p>
+
+          <p style="margin-top:12px;">
+            Byrna opens with Roar of Nature, Judge's Ion Cyclone and Polaris's
+            Comet collapse the defense fast, and Judge's next Cyclone has only
+            Luther left to hit.
+          </p>
+
+          <span class="value">
+            Won · Judge 2nd, closer to Folio than in fight 1
+          </span>
+
+        </article>
+
+
+        <article class="card">
+
+          <h3>Fight 3 — Electra Defense</h3>
+
+          <p>
+            <b>Defense:</b> Electra von Grave, Julius, Satori, Somna, Lian
+          </p>
+
+          <p style="margin-top:12px;">
+            With Electra alone, the cast order is clearest: Polaris uses
+            Pulsing Comet, Judge follows with Ion Cyclone, and Immortal Shell
+            and Pain's Embrace keep Electra standing for a while.
+          </p>
+
+          <span class="value">
+            Won · Judge's highest damage, ranked 3rd
+          </span>
+
+        </article>
+
+
+        <article class="card">
+
+          <h3>All Three Fights</h3>
+
+          <p>
+            All five attackers survive all three fights. Folio leads the
+            damage every time; Judge places second, second and third.
+          </p>
+
+          <span class="value">
+            3 wins · 0 attackers lost
+          </span>
+
+        </article>
+
+      </div>
+
+      <div class="note">
+        The scoreboard combines damage from many casts and effects, so it
+        cannot show how much came from a single Overload. A repeat against
+        the same defense at a lower Relic level would measure the upgrade
+        more directly.
+      </div>
+
+    </section>
+
+
+    <!-- VERDICT -->
+
+    <section>
+
+      <div class="feature">
+
+        <h2>Judge + Polaris</h2>
+
+        <p>
+          The pairing to watch is Judge and Polaris. Pulsing Comet is one
+          setup; Shooting Star can stun enemies around the center of the
+          formation, and Glacial Fortress can stun nearby enemies when it
+          breaks.
+        </p>
+
+        <p style="margin-top:14px;">
+          When a new stun lands on an enemy that is already stunned, Aurora
+          Borealis makes that enemy take more Magic Damage, especially from
+          Way of Progress heroes like Judge. Overload has its own check for an
+          existing stun. With six strikes per enemy from Ion Cyclone, Judge
+          has plenty of chances to follow up.
+        </p>
+
+      </div>
+
+    </section>
+
+
+    <!-- VIDEO -->
+
+    <section>
+
+      <h2>Watch Judge's Relics Tested</h2>
+
+      <p class="section-copy">
+        Watch the full Gods of Alliance breakdown of Overload, the six-strike
+        Ion Cyclone and all three attacks at Relic Level 10.
+      </p>
+
+      <div class="video-wrap">
+
+        <iframe
+          src="https://www.youtube.com/embed/Sfm3Mp3gOMA"
+          title="Judge Got His Relics — Gods of Alliance"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen>
+        </iframe>
+
+      </div>
+
+    </section>
+
+
+    <footer>
+      GODS OF ALLIANCE • HERO WARS ALLIANCE NEWS & ANALYSIS
+    </footer>
+
+  </main>
+
+
+  <script src="goa-global.js"></script>
+
+</body>
+</html>

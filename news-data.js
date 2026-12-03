@@ -1,6 +1,19 @@
 
 window.GOA_NEWS_ARTICLES = [
   {
+    id: "judge-relics",
+    title: "JUDGE — GOT HIS RELICS",
+    label: "NEW RELICS",
+    category: "heroes",
+    order: 5,
+    image: "Images/News/judge-relics-cover.jpg",
+    url: "judge-relics.html",
+    subtitle: "OVERLOAD • ION CYCLONE • RELIC LEVEL 10",
+    description:
+      "Judge has his Legendary Relics. Overload extends stuns already in progress and Ion Cyclone strikes six times per enemy at Level 10. Tested in three attacks alongside Polaris, Julius, Byrna and Folio.",
+    button: "READ ANALYSIS →"
+  },
+  {
     id: "eva-new-talisman",
     title: "EVA — NEW TALISMAN",
     label: "NEW TALISMAN",
