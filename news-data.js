@@ -1,6 +1,19 @@
 
 window.GOA_NEWS_ARTICLES = [
   {
+    id: "eva-new-talisman",
+    title: "EVA — NEW TALISMAN",
+    label: "NEW TALISMAN",
+    category: "heroes",
+    order: 4,
+    image: "Images/News/eva-new-talisman.jpg",
+    url: "eva-new-talisman.html",
+    subtitle: "TALISMAN OF SNIPER • HEALTH • ARMOR",
+    description:
+      "Eva's second Talisman trades Agility and Armor Penetration for Health and Armor. We tested the Talisman of Sniper against her Talisman of Candidate in 60 battles against three Gold Relic defenses.",
+    button: "READ ANALYSIS →"
+  },
+  {
     id: "wodryn-new-hero",
     title: "WODRYN — NEW HERO",
     label: "NEW HERO",
