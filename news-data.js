@@ -1,6 +1,19 @@
 
 window.GOA_NEWS_ARTICLES = [
   {
+    id: "legendary-hydra-best-teams",
+    title: "LEGENDARY HYDRA — BEST TEAMS",
+    label: "BATTLE TEST",
+    category: "guild",
+    order: 10,
+    image: "Images/News/legendary-hydra-best-teams-cover.jpg",
+    url: "legendary-hydra-best-teams.html",
+    subtitle: "ALL 6 HEADS DEFEATED • ONE TEAM FOR FIVE • TWO FOR WIND",
+    description:
+      "One Mushy & Shroom, Xe'Sha, Faceless, Aidan and Martha team clears Darkness, Light, Fire, Water and Earth. Wind falls to Jhu's team and a Byrna finisher. Builds still unfinished, every clear on video.",
+    button: "READ NEWS →"
+  },
+  {
     id: "wodryn-relics",
     title: "WODRYN — GOT HIS RELICS",
     label: "NEW RELICS",
