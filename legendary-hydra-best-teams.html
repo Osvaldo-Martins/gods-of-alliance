@@ -465,6 +465,22 @@
       font-size: 13px;
       letter-spacing: 1px;
     }
+.heads{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:20px}
+.head{position:relative;border-radius:18px;padding:20px;background:linear-gradient(160deg,color-mix(in srgb,var(--el) 22%,#0e0b12) 0%,#0e0b12 60%);border:1px solid color-mix(in srgb,var(--el) 55%,transparent);overflow:hidden}
+.head .top{display:flex;gap:16px;align-items:center}
+.head .art{width:96px;height:96px;border-radius:16px;object-fit:cover;border:2px solid var(--el);box-shadow:0 0 22px color-mix(in srgb,var(--el) 55%,transparent);background:#120d18;image-rendering:auto}
+.head.big .art{width:120px;height:120px}
+.head h3{font-family:Georgia,serif;font-size:26px;color:#fff;line-height:1.1}
+.head .el{font-size:11px;letter-spacing:2px;font-weight:900;color:var(--el);text-transform:uppercase}
+.badges{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0 14px}
+.badge{font-size:11px;font-weight:800;letter-spacing:.5px;padding:5px 9px;border-radius:999px;background:color-mix(in srgb,var(--el) 18%,transparent);color:#fff;border:1px solid color-mix(in srgb,var(--el) 45%,transparent)}
+.clock{display:flex;align-items:baseline;gap:8px}
+.clock b{font-size:44px;line-height:1;color:var(--gold-light);font-family:Georgia,serif}
+.clock span{font-size:11px;letter-spacing:2px;color:var(--muted);font-weight:900}
+.bar{height:6px;border-radius:6px;background:rgba(255,255,255,.08);margin-top:10px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--el)}
+.tip{margin-top:12px;font-size:13px;color:var(--muted);line-height:1.5}
+@media(max-width:900px){.heads{grid-template-columns:1fr}}
   </style>
 </head>
 
@@ -636,87 +652,46 @@
 
     <section>
 
-      <h2>Five Heads, One Formation</h2>
+      <h2>Five Heads, One Team · Wind Takes Two</h2>
 
       <p class="section-copy">
         Each fight starts slowly while the team builds up copies and
-        sacrifices, then the damage arrives much faster at the end. Watch
-        the closing phase, not the opening.
+        sacrifices, then the damage arrives fast at the end. Watch the
+        closing phase, not the opening.
       </p>
 
-      <div class="grid-2">
+      <div class="heads">
+        <article class="head" style="--el:#8a6cff"><div class="top"><img class="art" src="Images/News/hydra-heads/dark.png" alt="Darkness Legendary Hydra head"><div><div class="el">Legendary head</div><h3>Darkness</h3></div></div>
+          <div class="badges"><span class="badge">Magic damage</span><span class="badge">Cursed Flame</span><span class="badge">No healing</span></div>
+          <div class="clock"><b>33s</b><span>LEFT ON THE CLOCK</span></div>
+          <p class="tip">Heals are blocked, but Mushy still wins it.</p></article>
+        <article class="head" style="--el:#ffd76a"><div class="top"><img class="art" src="Images/News/hydra-heads/light.png" alt="Light Legendary Hydra head"><div><div class="el">Legendary head</div><h3>Light</h3></div></div>
+          <div class="badges"><span class="badge">Pure damage</span><span class="badge">Blind</span></div>
+          <div class="clock"><b>35s</b><span>LEFT ON THE CLOCK</span></div>
+          <p class="tip">Xe'Sha's damage jumps here.</p></article>
+        <article class="head" style="--el:#ff6a3d"><div class="top"><img class="art" src="Images/News/hydra-heads/fire.png" alt="Fire Legendary Hydra head"><div><div class="el">Legendary head</div><h3>Fire</h3></div></div>
+          <div class="badges"><span class="badge">Physical damage</span><span class="badge">Burn</span><span class="badge">Armor down</span></div>
+          <div class="clock"><b>29s</b><span>LEFT ON THE CLOCK</span></div>
+          <p class="tip">Aidan's Flame Shield keeps the team going.</p></article>
+        <article class="head" style="--el:#3db8ff"><div class="top"><img class="art" src="Images/News/hydra-heads/water.png" alt="Water Legendary Hydra head"><div><div class="el">Legendary head</div><h3>Water</h3></div></div>
+          <div class="badges"><span class="badge">Physical damage</span><span class="badge">Front line hit hardest</span><span class="badge">Slow</span></div>
+          <div class="clock"><b>14s</b><span>LEFT ON THE CLOCK</span></div>
+          <p class="tip">Tighter: watch the closing phase.</p></article>
+        <article class="head" style="--el:#7ed957"><div class="top"><img class="art" src="Images/News/hydra-heads/earth.png" alt="Earth Legendary Hydra head"><div><div class="el">Legendary head</div><h3>Earth</h3></div></div>
+          <div class="badges"><span class="badge">Physical damage</span><span class="badge">Stun</span></div>
+          <div class="clock"><b>7s</b><span>LEFT ON THE CLOCK</span></div>
+          <p class="tip">94% health left at 0:58, then it collapses. Uses Aidan's higher-Power build.</p></article>
+        <article class="head" style="--el:#d7a6ff"><div class="top"><img class="art" src="Images/News/hydra-heads/wind.png" alt="Wind Legendary Hydra head"><div><div class="el">Legendary head</div><h3>Wind</h3></div></div>
+          <div class="badges"><span class="badge">Magic damage</span><span class="badge">Push back</span><span class="badge">Slow</span></div>
+          <div class="clock"><b>6s</b><span>LEFT ON THE CLOCK</span></div>
+          <p class="tip">Two attacks: Jhu's team opens, the Byrna team finishes. <a href="#wind" style="color:var(--gold)">See below ↓</a></p></article>
+      </div>
 
-        <article class="card">
-          <h3>Darkness</h3>
-          <p>
-            Magic damage from basic attacks and breath, plus a physical head
-            strike. The breath applies Cursed Flame, which stops affected
-            heroes being healed: a direct challenge to a team built on
-            healing. The health bar moves slowly at first, then collapses.
-          </p>
-          <span class="timer">⏱ 33 SECONDS LEFT</span><br>
-          <span class="value">Mushy leads damage by a wide margin · Aidan leads healing</span>
-        </article>
-
-        <article class="card">
-          <h3>Light</h3>
-          <p>
-            The breath deals pure damage and applies Blind, so affected
-            heroes miss physical damage. The team has plenty of magic damage
-            but still needs the recovery to survive. Near-full health well
-            into the fight, then a fast finish.
-          </p>
-          <span class="timer">⏱ 35 SECONDS LEFT</span><br>
-          <span class="value">Xe'Sha's damage rises · Mushy still on top</span>
-        </article>
-
-        <article class="card">
-          <h3>Fire</h3>
-          <p>
-            Physical basic attacks and breath. The breath burns, lowering
-            Armor and dealing physical damage over time. Aidan's healing and
-            Flame Shield keep the team functioning, while the healing keeps
-            powering Mushy.
-          </p>
-          <span class="timer">⏱ 29 SECONDS LEFT</span><br>
-          <span class="value">Third clear with comfortable time left</span>
-        </article>
-
-        <article class="card">
-          <h3>Water</h3>
-          <p>
-            The breath deals physical damage, hits front-line heroes harder
-            and slows them, pressuring both survival and the team's rhythm.
-            Most of its health is still there approaching the final minute.
-          </p>
-          <span class="timer">⏱ 14 SECONDS LEFT</span><br>
-          <span class="value">Enough, with a smaller margin</span>
-        </article>
-
-        <article class="card">
-          <h3>Earth</h3>
-          <p>
-            The breath deals physical damage and stuns the first hero hit
-            and those nearby. This clear uses Aidan's higher-Power
-            configuration. With 58 seconds left Earth still has about 94%
-            of its health; with 10 seconds left, more than 80 million health
-            remains. Then the bar collapses.
-          </p>
-          <span class="timer">⏱ 7 SECONDS LEFT</span><br>
-          <span class="value">Aidan's highest healing of the five</span>
-        </article>
-
-        <article class="card">
-          <h3>If your attempt falls short</h3>
-          <p>
-            Compare it with the recording: when the first copy activates,
-            whether anyone falls, and how the closing phase develops. The
-            tighter Water and Earth finishes show where to watch your own
-            heroes most closely.
-          </p>
-          <span class="value">Five heads, one formation</span>
-        </article>
-
+      <div class="note">
+        <strong>If your attempt falls short:</strong> compare it with the
+        recording. When does the first copy activate, does anyone fall, and
+        how does the closing phase develop? The tight Water and Earth
+        finishes show where to watch your own heroes most closely.
       </div>
 
     </section>
@@ -724,7 +699,7 @@
 
     <!-- WIND -->
 
-    <section>
+    <section id="wind">
 
       <h2>Wind — Two Teams in Sequence</h2>
 
